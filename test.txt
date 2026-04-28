@@ -1,0 +1,385 @@
+[?25l[?2004h╭────────────────────────────╮
+│ ⣽  Running: uv run main.py │
+╰┬───────────────────────────╯
+[3A
+│ ⣻  Running: uv run main.py │
+
+[3A
+│ ⢿  Running: uv run main.py │
+
+[3A
+│ ⡿  Running: uv run main.py │
+
+[3A
+│ ⣟  Running: uv run main.py │
+
+[3A
+│ ⣯  Running: uv run main.py │
+
+[3A
+│ ⣷  Running: uv run main.py │
+
+[3A
+│ ⣾  Running: uv run main.py │
+
+[3A
+│ ?  Running: uv run main.py │
+
+ ├─  ?  Expect exit code 2
+╭──────────────────────────────────────────────────────────────────────────────────────────────╮
+│ ⣽  Running: uv run main.py "Why are episodes 7-9 so much worse than 1-6? Use one paragraph." │
+╰┬─────────────────────────────────────────────────────────────────────────────────────────────╯
+[7A
+
+
+
+
+│ ⣻  Running: uv run main.py "Why are episodes 7-9 so much worse than 1-6? Use one paragraph." │
+
+[7A
+
+
+
+
+│ ⢿  Running: uv run main.py "Why are episodes 7-9 so much worse than 1-6? Use one paragraph." │
+
+[7A
+
+
+
+
+│ ⡿  Running: uv run main.py "Why are episodes 7-9 so much worse than 1-6? Use one paragraph." │
+
+[7A
+
+
+
+
+│ ⣟  Running: uv run main.py "Why are episodes 7-9 so much worse than 1-6? Use one paragraph." │
+
+[7A
+
+
+
+
+│ ⣯  Running: uv run main.py "Why are episodes 7-9 so much worse than 1-6? Use one paragraph." │
+
+[7A
+
+
+
+
+│ ⣷  Running: uv run main.py "Why are episodes 7-9 so much worse than 1-6? Use one paragraph." │
+
+[7A
+
+
+
+
+│ ⣾  Running: uv run main.py "Why are episodes 7-9 so much worse than 1-6? Use one paragraph." │
+
+[7A
+
+
+
+
+│ ⣽  Running: uv run main.py "Why are episodes 7-9 so much worse than 1-6? Use one paragraph." │
+
+[7A
+
+
+
+
+│ ⣻  Running: uv run main.py "Why are episodes 7-9 so much worse than 1-6? Use one paragraph." │
+
+[7A
+
+
+
+
+│ ⢿  Running: uv run main.py "Why are episodes 7-9 so much worse than 1-6? Use one paragraph." │
+
+[7A
+
+
+
+
+│ ⡿  Running: uv run main.py "Why are episodes 7-9 so much worse than 1-6? Use one paragraph." │
+
+[7A
+
+
+
+
+│ ⣟  Running: uv run main.py "Why are episodes 7-9 so much worse than 1-6? Use one paragraph." │
+
+[7A
+
+
+
+
+│ ⣯  Running: uv run main.py "Why are episodes 7-9 so much worse than 1-6? Use one paragraph." │
+
+[7A
+
+
+
+
+│ ⣷  Running: uv run main.py "Why are episodes 7-9 so much worse than 1-6? Use one paragraph." │
+
+[7A
+
+
+
+
+│ ⣾  Running: uv run main.py "Why are episodes 7-9 so much worse than 1-6? Use one paragraph." │
+
+[7A
+
+
+
+
+│ ⣽  Running: uv run main.py "Why are episodes 7-9 so much worse than 1-6? Use one paragraph." │
+
+[7A
+
+
+
+
+│ ⣻  Running: uv run main.py "Why are episodes 7-9 so much worse than 1-6? Use one paragraph." │
+
+[7A
+
+
+
+
+│ ⢿  Running: uv run main.py "Why are episodes 7-9 so much worse than 1-6? Use one paragraph." │
+
+[7A
+
+
+
+
+│ ⡿  Running: uv run main.py "Why are episodes 7-9 so much worse than 1-6? Use one paragraph." │
+
+[7A
+
+
+
+
+│ ⣟  Running: uv run main.py "Why are episodes 7-9 so much worse than 1-6? Use one paragraph." │
+
+[7A
+
+
+
+
+│ ⣯  Running: uv run main.py "Why are episodes 7-9 so much worse than 1-6? Use one paragraph." │
+
+[7A
+
+
+
+
+│ ⣷  Running: uv run main.py "Why are episodes 7-9 so much worse than 1-6? Use one paragraph." │
+
+[7A
+
+
+
+
+│ ⣾  Running: uv run main.py "Why are episodes 7-9 so much worse than 1-6? Use one paragraph." │
+
+[7A
+
+
+
+
+│ ⣽  Running: uv run main.py "Why are episodes 7-9 so much worse than 1-6? Use one paragraph." │
+
+[7A
+
+
+
+
+│ ⣻  Running: uv run main.py "Why are episodes 7-9 so much worse than 1-6? Use one paragraph." │
+
+[7A
+
+
+
+
+│ ⢿  Running: uv run main.py "Why are episodes 7-9 so much worse than 1-6? Use one paragraph." │
+
+[7A
+
+
+
+
+│ ⡿  Running: uv run main.py "Why are episodes 7-9 so much worse than 1-6? Use one paragraph." │
+
+[7A
+
+
+
+
+│ ⣟  Running: uv run main.py "Why are episodes 7-9 so much worse than 1-6? Use one paragraph." │
+
+[7A
+
+
+
+
+│ ⣯  Running: uv run main.py "Why are episodes 7-9 so much worse than 1-6? Use one paragraph." │
+
+[7A
+
+
+
+
+│ ⣷  Running: uv run main.py "Why are episodes 7-9 so much worse than 1-6? Use one paragraph." │
+
+[7A
+
+
+
+
+│ ⣾  Running: uv run main.py "Why are episodes 7-9 so much worse than 1-6? Use one paragraph." │
+
+[7A
+
+
+
+
+│ ⣽  Running: uv run main.py "Why are episodes 7-9 so much worse than 1-6? Use one paragraph." │
+
+[7A
+
+
+
+
+│ ⣻  Running: uv run main.py "Why are episodes 7-9 so much worse than 1-6? Use one paragraph." │
+
+[7A
+
+
+
+
+│ ⢿  Running: uv run main.py "Why are episodes 7-9 so much worse than 1-6? Use one paragraph." │
+
+[7A
+
+
+
+
+│ ⡿  Running: uv run main.py "Why are episodes 7-9 so much worse than 1-6? Use one paragraph." │
+
+[7A
+
+
+
+
+│ ⣟  Running: uv run main.py "Why are episodes 7-9 so much worse than 1-6? Use one paragraph." │
+
+[7A
+
+
+
+
+│ ⣯  Running: uv run main.py "Why are episodes 7-9 so much worse than 1-6? Use one paragraph." │
+
+[7A
+
+
+
+
+│ ⣷  Running: uv run main.py "Why are episodes 7-9 so much worse than 1-6? Use one paragraph." │
+
+[7A
+
+
+
+
+│ ⣾  Running: uv run main.py "Why are episodes 7-9 so much worse than 1-6? Use one paragraph." │
+
+[7A
+
+
+
+
+│ ⣽  Running: uv run main.py "Why are episodes 7-9 so much worse than 1-6? Use one paragraph." │
+
+[7A
+
+
+
+
+│ ?  Running: uv run main.py "Why are episodes 7-9 so much worse than 1-6? Use one paragraph." │
+
+ ├─  ?  Expect exit code 0
+ ├─  ?  Expect stdout to contain all of:
+ │       - 'Prompt tokens:'             
+ │       - 'Response tokens:'           
+[11A [J[2K[?2004l[?25h[?1002l[?1003l[?1006l╭────────────────────────────╮
+│ ✓  Running: uv run main.py │
+╰┬───────────────────────────╯
+ ├─  ✓  Expect exit code 2
+
+ > Command exit code: 2
+ > Command stdout:
+
+usage: main.py [-h] user_prompt
+main.py: error: the following arguments are required: user_prompt
+╭──────────────────────────────────────────────────────────────────────────────────────────────╮
+│ X  Running: uv run main.py "Why are episodes 7-9 so much worse than 1-6? Use one paragraph." │
+╰┬─────────────────────────────────────────────────────────────────────────────────────────────╯
+ ├─  X  Expect exit code 0
+ ├─  ?  Expect stdout to contain all of:
+ │       - 'Prompt tokens:'             
+ │       - 'Response tokens:'           
+
+ > Command exit code: 1
+ > Command stdout:
+
+Traceback (most recent call last):
+  File "/home/himanshu/personal/ani-code/main.py", line 41, in <module>
+    main()
+    ~~~~^^
+  File "/home/himanshu/personal/ani-code/main.py", line 23, in main
+    result = client.models.generate_content(
+        model="gemini-2.5-flash",
+        contents=user_prompt,
+    )
+  File "/home/himanshu/personal/ani-code/.venv/lib/python3.13/site-packages/google/genai/models.py", line 6276, in generate_content
+    response = self._generate_content(
+        model=model, contents=contents, config=parsed_config
+    )
+  File "/home/himanshu/personal/ani-code/.venv/lib/python3.13/site-packages/google/genai/models.py", line 4730, in _generate_content
+    response = self._api_client.request(
+        'post', path, request_dict, http_options
+    )
+  File "/home/himanshu/personal/ani-code/.venv/lib/python3.13/site-packages/google/genai/_api_client.py", line 1537, in request
+    response = self._request(http_request, http_options, stream=False)
+  File "/home/himanshu/personal/ani-code/.venv/lib/python3.13/site-packages/google/genai/_api_client.py", line 1332, in _request
+    return self._retry(self._request_once, http_request, stream)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/himanshu/personal/ani-code/.venv/lib/python3.13/site-packages/tenacity/__init__.py", line 470, in __call__
+    do = self.iter(retry_state=retry_state)
+  File "/home/himanshu/personal/ani-code/.venv/lib/python3.13/site-packages/tenacity/__init__.py", line 371, in iter
+    result = action(retry_state)
+  File "/home/himanshu/personal/ani-code/.venv/lib/python3.13/site-packages/tenacity/__init__.py", line 413, in exc_check
+    raise retry_exc.reraise()
+          ~~~~~~~~~~~~~~~~~^^
+  File "/home/himanshu/personal/ani-code/.venv/lib/python3.13/site-packages/tenacity/__init__.py", line 184, in reraise
+    raise self.last_attempt.result()
+          ~~~~~~~~~~~~~~~~~~~~~~~~^^
+... output truncated
+
+
+Tests failed! ❌
+
+Failed Step: 2
+Error: expected status code 0, got 1
+
+You haven't passed, but you also haven't been penalized.
+
