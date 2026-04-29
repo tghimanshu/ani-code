@@ -1,3 +1,4 @@
+from google.genai import types
 import os
 
 
@@ -27,3 +28,22 @@ def write_file(working_directory, file_path, content):
 
     except Exception as e:
         return f"Error: {str(e)}"
+
+
+schema_write_file = types.FunctionDeclaration(
+    name="write_file",
+    description="Writes content to a file at the specified path relative to the working directory. If the file does not exist, it will be created. If it does exist, it will be overwritten.",
+    parameters=types.Schema(
+        type=types.Type.OBJECT,
+        properties={
+            "file_path": types.Schema(
+                type=types.Type.STRING,
+                description="The path to the file to write, relative to the working directory. This can include subdirectories (e.g., 'subdir/file.txt').",
+            ),
+            "content": types.Schema(
+                type=types.Type.STRING,
+                description="The content to write to the file.",
+            ),
+        },
+    ),
+)
